@@ -65,7 +65,7 @@ Google's own rules are in `google.md`. Here are the ones Tiendanube's help gives
 | TN-43 | paquete_medidas | formato_de_dato | entero_cm | obligatoria | todos | cuando:se_importa | In centimeters, without decimals. The columns appear only if the store has an integrated shipping method | oficial | confirmada_en_la_fuente | [cómo completar la planilla](https://ayuda.tiendanube.com/es_AR/122710-importar-y-exportar-productos/como-completar-el-excel-de-carga-masiva-de-productos) | 24-dic-2026 | |
 | TN-44 | url_corta | formato_de_dato | sin_tildes_ni_espacios | obligatoria | todos | cuando:se_importa | It doesn't take ñ or capital letters either. Made-up example: `maceta-geometrica-pla` | oficial | confirmada_en_la_fuente | [errores comunes](https://ayuda.tiendanube.com/es_AR/122710-importar-y-exportar-productos/errores-comunes-de-la-carga-masiva) | 24-dic-2026 | |
 | TN-45 | url_corta | a_mano | Don't change it on a product that already exists | obligatoria | todos | cuando:se_importa | The URL identifier is the spreadsheet's key: if it changes, another product is created | oficial | confirmada_en_la_fuente | [cómo completar la planilla](https://ayuda.tiendanube.com/es_AR/122710-importar-y-exportar-productos/como-completar-el-excel-de-carga-masiva-de-productos) | 24-dic-2026 | |
-| TN-46 | visibilidad | lista_de_valores | `Visible`, `No listado`, `Oculto` | obligatoria | todos | cuando:se_importa | If the Mostrar en tienda (show in store) column is there too, this one rules | oficial | confirmada_en_la_fuente | [cómo completar la planilla](https://ayuda.tiendanube.com/es_AR/122710-importar-y-exportar-productos/como-completar-el-excel-de-carga-masiva-de-productos) | 24-dic-2026 | |
+| TN-46 | visibilidad | lista_de_valores | `Visible`, `No listado`, `Oculto` | obligatoria | todos | cuando:se_importa | If the Mostrar en tienda (show in store) column is there too, this one takes priority | oficial | confirmada_en_la_fuente | [cómo completar la planilla](https://ayuda.tiendanube.com/es_AR/122710-importar-y-exportar-productos/como-completar-el-excel-de-carga-masiva-de-productos) | 24-dic-2026 | |
 | TN-47 | visibilidad | a_mano | New products go in as `Oculto` | recomendada | todos | todos | Upload new products hidden, review them, and only then publish them | criterio_nuestro | no_corresponde | no_hay | 24-dic-2026 | |
 | TN-48 | envio_sin_cargo | lista_de_valores | `SI`, `NO` | obligatoria | todos | cuando:se_importa | In capital letters and without an accent | oficial | confirmada_en_la_fuente | [cómo completar la planilla](https://ayuda.tiendanube.com/es_AR/122710-importar-y-exportar-productos/como-completar-el-excel-de-carga-masiva-de-productos) | 24-dic-2026 | |
 | TN-49 | producto_fisico | lista_de_valores | `SI`, `NO` | obligatoria | todos | cuando:se_importa | In capital letters and without an accent. A digital product, like an STL file, takes `NO` | oficial | confirmada_en_la_fuente | [cómo completar la planilla](https://ayuda.tiendanube.com/es_AR/122710-importar-y-exportar-productos/como-completar-el-excel-de-carga-masiva-de-productos) | 24-dic-2026 | |
@@ -183,20 +183,20 @@ The spreadsheet creates and edits products, but it doesn't delete them. Source f
 | Nombre | `titulo` |
 | Categorías | `categoria` |
 | Nombre y Valor de propiedad 1, 2 y 3 | `variantes` |
-| Price | `precio` |
+| Precio | `precio` |
 | Precio promocional | `precio_oferta` |
 | Peso | `paquete_peso` |
 | Alto, Ancho, Profundidad | `paquete_medidas` |
 | Stock | `stock` |
 | SKU | `codigo_propio` |
-| Barcode | `codigo_de_barras` |
-| Mostrar en tienda | `visibilidad`, with `SI` or `NO`. The Visibilidad column rules |
+| Código de barras | `codigo_de_barras` |
+| Mostrar en tienda | `visibilidad`, with `SI` or `NO`. The Visibilidad column takes priority |
 | Envío sin cargo | `envio_sin_cargo` |
 | Descripción | `descripcion` |
 | Tags | `etiquetas` |
 | Título para SEO | `titulo_seo` |
 | Descripción para SEO | `descripcion_seo` |
-| Mark | `marca` |
+| Marca | `marca` |
 | Producto físico | `producto_fisico` |
 | MPN | `codigo_fabricante` |
 | Sexo | `genero` |

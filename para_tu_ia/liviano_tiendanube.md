@@ -498,7 +498,7 @@ These are all the rules for this platform. The link for each one is in `paginas/
 | TN-43 | paquete_medidas | formato_de_dato | entero_cm | obligatoria | todos | cuando:se_importa | In centimeters, without decimals. The columns appear only if the store has an integrated shipping method | oficial |
 | TN-44 | url_corta | formato_de_dato | sin_tildes_ni_espacios | obligatoria | todos | cuando:se_importa | It doesn't take ñ or capital letters either. Made-up example: `maceta-geometrica-pla` | oficial |
 | TN-45 | url_corta | a_mano | Don't change it on a product that already exists | obligatoria | todos | cuando:se_importa | The URL identifier is the spreadsheet's key: if it changes, another product is created | oficial |
-| TN-46 | visibilidad | lista_de_valores | `Visible`, `No listado`, `Oculto` | obligatoria | todos | cuando:se_importa | If the Mostrar en tienda (show in store) column is there too, this one rules | oficial |
+| TN-46 | visibilidad | lista_de_valores | `Visible`, `No listado`, `Oculto` | obligatoria | todos | cuando:se_importa | If the Mostrar en tienda (show in store) column is there too, this one takes priority | oficial |
 | TN-47 | visibilidad | a_mano | New products go in as `Oculto` | recomendada | todos | todos | Upload new products hidden, review them, and only then publish them | criterio_nuestro |
 | TN-48 | envio_sin_cargo | lista_de_valores | `SI`, `NO` | obligatoria | todos | cuando:se_importa | In capital letters and without an accent | oficial |
 | TN-49 | producto_fisico | lista_de_valores | `SI`, `NO` | obligatoria | todos | cuando:se_importa | In capital letters and without an accent. A digital product, like an STL file, takes `NO` | oficial |

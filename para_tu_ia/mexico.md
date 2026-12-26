@@ -462,7 +462,7 @@ The sentences for the person are in `preguntas.md`, step 1.
 |---|---|
 | Selling without a company | It's possible, with the "Particular" (individual) option in the [registration guide](https://vender.amazon.com.mx/vender/guia-de-registro) |
 | Paperwork | RFC (tax ID) with a Constancia de Situación Fiscal (tax status certificate), ID, proof of address less than 90 days old, a card that accepts international charges, a bank account, and a photo or video of your face. They're in the same [registration guide](https://vender.amazon.com.mx/vender/guia-de-registro) |
-| Fee | Professional plan: 12 months without a fee. After that, 75 Mexican pesos per month if you sold less than 26.000 the month before, or 600 if not, according to the [pricing page](https://vender.amazon.com.mx/precios) |
+| Fee | Professional plan: 12 months without a fee. After that, 75 Mexican pesos per month if you sold less than 26,000 the month before, or 600 if not, according to the [pricing page](https://vender.amazon.com.mx/precios) |
 | Commission | From 8% to 20% of each sale, depending on the category, on the same [pricing page](https://vender.amazon.com.mx/precios) |
 
 **If you live in another country.** Amazon doesn't have its own store in Argentina, Chile, Colombia, Peru, or Uruguay: in the region only Mexico and Brazil are listed, according to its page on [selling in Latin America](https://sell.amazon.com/es/global-selling/latin-america). All five are on the list of [accepted countries of residence](https://sellercentral.amazon.com.mx/help/hub/reference/external/G200405020?locale=es-MX), with a valid phone number and an international credit or debit card; for Argentina there's no phone support. That doesn't settle taxes, importing, or shipping to Mexico.
@@ -660,7 +660,7 @@ If your product doesn't have a code, don't buy one from just anyone or use someo
 1. Download the spreadsheet for your category from your account (it's an .xlsx file) and save an untouched copy.
 2. Give the other one to your AI together with the sheets. The AI fills in the rows and doesn't change the headers.
 3. Without a barcode, the ID type is "GTIN exempt" and the code column stays empty.
-4. Upload it and look at the preview, which shows errors for up to 1.000 products.
+4. Upload it and look at the preview, which shows errors for up to 1,000 products.
 5. If there are errors, download the report in Excel and give it to the AI.
 6. To change only price and quantity there's another, shorter spreadsheet: it has SKU, price, and quantity.
 
@@ -2175,7 +2175,7 @@ These are the rules noted for Mexico. If one names another that is not here, tha
 | TN-43 | paquete_medidas | formato_de_dato | entero_cm | obligatoria | cuando:se_importa | In centimeters, without decimals. The columns appear only if the store has an integrated shipping method | oficial | F1 |
 | TN-44 | url_corta | formato_de_dato | sin_tildes_ni_espacios | obligatoria | cuando:se_importa | It doesn't take ñ or capital letters either. Made-up example: `maceta-geometrica-pla` | oficial | F12 |
 | TN-45 | url_corta | a_mano | Don't change it on a product that already exists | obligatoria | cuando:se_importa | The URL identifier is the spreadsheet's key: if it changes, another product is created | oficial | F1 |
-| TN-46 | visibilidad | lista_de_valores | `Visible`, `No listado`, `Oculto` | obligatoria | cuando:se_importa | If the Mostrar en tienda (show in store) column is there too, this one rules | oficial | F1 |
+| TN-46 | visibilidad | lista_de_valores | `Visible`, `No listado`, `Oculto` | obligatoria | cuando:se_importa | If the Mostrar en tienda (show in store) column is there too, this one takes priority | oficial | F1 |
 | TN-47 | visibilidad | a_mano | New products go in as `Oculto` | recomendada | todos | Upload new products hidden, review them, and only then publish them | criterio_nuestro | no_hay |
 | TN-48 | envio_sin_cargo | lista_de_valores | `SI`, `NO` | obligatoria | cuando:se_importa | In capital letters and without an accent | oficial | F1 |
 | TN-49 | producto_fisico | lista_de_valores | `SI`, `NO` | obligatoria | cuando:se_importa | In capital letters and without an accent. A digital product, like an STL file, takes `NO` | oficial | F1 |
@@ -2311,20 +2311,20 @@ The spreadsheet creates and edits products, but it doesn't delete them. Source f
 | Nombre | `titulo` |
 | Categorías | `categoria` |
 | Nombre y Valor de propiedad 1, 2 y 3 | `variantes` |
-| Price | `precio` |
+| Precio | `precio` |
 | Precio promocional | `precio_oferta` |
 | Peso | `paquete_peso` |
 | Alto, Ancho, Profundidad | `paquete_medidas` |
 | Stock | `stock` |
 | SKU | `codigo_propio` |
-| Barcode | `codigo_de_barras` |
-| Mostrar en tienda | `visibilidad`, with `SI` or `NO`. The Visibilidad column rules |
+| Código de barras | `codigo_de_barras` |
+| Mostrar en tienda | `visibilidad`, with `SI` or `NO`. The Visibilidad column takes priority |
 | Envío sin cargo | `envio_sin_cargo` |
 | Descripción | `descripcion` |
 | Tags | `etiquetas` |
 | Título para SEO | `titulo_seo` |
 | Descripción para SEO | `descripcion_seo` |
-| Mark | `marca` |
+| Marca | `marca` |
 | Producto físico | `producto_fisico` |
 | MPN | `codigo_fabricante` |
 | Sexo | `genero` |
@@ -4274,7 +4274,7 @@ Always these, with these names and in this order:
 | producto | nombre | pagina | canal | pais | estado | faltantes | avisos | fecha_de_armado | fecha_de_carga | visitas_antes | visitas_despues |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | P01 | Maceta con plato | mercadolibre | no_tiene | argentina | FALTA_UN_DATO_TUYO | medidas_detalle | ML-01 | (today's date) | | | |
-| P02 | Soporte de auriculares | mercadolibre | no_tiene | argentina | STOPPED | permiso_del_autor | nada | (today's date) | | | |
+| P02 | Soporte de auriculares | mercadolibre | no_tiene | argentina | FRENADA | permiso_del_autor | nada | (today's date) | | | |
 | P03 | Organizador de cajón | woocommerce | no_tiene | argentina | LISTA_PARA_PEGAR | nada | nada | (today's date) | (date) | 40 in 30 days | 55 in 30 days |
 
 

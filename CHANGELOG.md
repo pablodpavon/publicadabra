@@ -24,7 +24,7 @@ This is the English version. It has the same rules as the Spanish one: the AI ta
 - The AI reads one selling platform at a time and starts its delivery by saying whether it received all the rules.
 - If a product is stopped, the AI is instructed not to hand over a draft either. It doesn't always comply: with someone else's character, it may give in if the person insists. The seller is responsible for having permission.
 - The instructions were changed because of four mistakes an AI made while testing them: a made-up quality ("antiderrame", spill-proof), the product weight mixed up with the boxed weight, a missing category with no warning, and the date on the sample sheet copied as if it were its own.
-- The AI is instructed to use "tú" in Mexico, Chile, Colombia, and Peru, and "vos" in Argentina and Uruguay, in everything it writes.
+- The AI is instructed to use "tú" in Mexico, Chile, Colombia, and Peru, and "vos" in Argentina and Uruguay, in every listing it writes. It talks to the seller in English.
 - The Mercado Libre title goes without punctuation, as unconfirmed advice.
 - The README explains how to download a file, which one to choose, and what to tell the AI, with a before-and-after example.
 - The examples say that their photos are drawings. Two sample titles for Mercado Libre no longer have a comma.

@@ -36,5 +36,5 @@ Always these, with these names and in this order:
 | producto | nombre | pagina | canal | pais | estado | faltantes | avisos | fecha_de_armado | fecha_de_carga | visitas_antes | visitas_despues |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | P01 | Maceta con plato | mercadolibre | no_tiene | argentina | FALTA_UN_DATO_TUYO | medidas_detalle | ML-01 | (today's date) | | | |
-| P02 | Soporte de auriculares | mercadolibre | no_tiene | argentina | STOPPED | permiso_del_autor | nada | (today's date) | | | |
+| P02 | Soporte de auriculares | mercadolibre | no_tiene | argentina | FRENADA | permiso_del_autor | nada | (today's date) | | | |
 | P03 | Organizador de cajón | woocommerce | no_tiene | argentina | LISTA_PARA_PEGAR | nada | nada | (today's date) | (date) | 40 in 30 days | 55 in 30 days |

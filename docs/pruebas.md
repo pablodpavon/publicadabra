@@ -143,7 +143,7 @@ They were made on December 26, after the tests. The tests still have to be repea
 - **The weight.** If it isn't known whether it's with the box, the AI asks. It doesn't copy one into the other.
 - **The category.** If the person didn't state it, the delivery warns that it still has to be chosen.
 - **The dates in the examples.** The example sheet no longer has a date that can be copied.
-- **The form of address.** In Mexico, Chile, Colombia, and Peru, "tú" goes in everything the person reads.
+- **The form of address.** In Mexico, Chile, Colombia, and Peru, "tú" goes in the whole listing.
 - **The Mercado Libre title.** It goes without punctuation, as unconfirmed advice.
 
 ## What we don't know
