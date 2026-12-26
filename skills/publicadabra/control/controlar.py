@@ -322,7 +322,7 @@ def juntar_fallas_reglas(base, hoy, filas, paginas, validar_fecha_leido=True):
         except ValueError:
             return str(Path(archivo).name)
     def informar(archivo, linea, identificador, columna, problema, esperado):
-        fallas.append('{}:{}: {}: {}: {}; expected {}.'.format(mostrar_archivo(archivo), linea, identificador or '(sin id)', columna, problema, esperado))
+        fallas.append('{}:{}: {}: {}: {}; expected {}.'.format(mostrar_archivo(archivo), linea, identificador or '(no id)', columna, problema, esperado))
     for (_, nombre), pagina in paginas.items():
         if pagina['tipo'] != 'paginas':
             continue
@@ -407,7 +407,7 @@ def juntar_fallas_reglas(base, hoy, filas, paginas, validar_fecha_leido=True):
             if fila['exigencia'] not in es:
                 error('exigencia', "doesn't fit the level and type", ', '.join(sorted(es)))
             if fila['fuente'] == 'no_hay' and not acepta_no_hay:
-                error('fuente', 'the link for this level is missing', 'un link https')
+                error('fuente', 'the link for this level is missing', 'an https link')
         for columna in ('leido', 'rige_desde'):
             if columna == 'rige_desde' and not fila[columna]:
                 continue
@@ -1187,7 +1187,7 @@ def controlar_edad(campo, bloque, de_la_ficha):
         filas.append(fila)
     if len(puntas) == 2:
         (minimo, fila_min), (maximo, fila_max) = puntas['minim'], puntas['maxim']
-        marcas.append(juzgar_edad(minimo, maximo, 'de {} a {}'.format(fila_min['valor'], fila_max['valor']), de_la_ficha))
+        marcas.append(juzgar_edad(minimo, maximo, 'from {} to {}'.format(fila_min['valor'], fila_max['valor']), de_la_ficha))
         fila_min['valor'] = fila_max['valor'] = ''
     if filas:
         bloque['tabla'] = filas
