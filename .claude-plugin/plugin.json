@@ -1,0 +1,9 @@
+{
+  "name": "publicadabra",
+  "displayName": "Publicadabra",
+  "version": "1.0.0",
+  "description": "Puts together your product listings for each platform where you sell in Latin America: Mercado Libre, Tiendanube, Shopify, WooCommerce, Google, WhatsApp Business, Facebook Marketplace, and Amazon Mexico. It asks for what's missing and checks each platform's limits.",
+  "author": {"name": "Publicadabra"},
+  "license": "CC-BY-4.0",
+  "keywords": ["sell-online", "listings", "latin-america", "3d-printing", "mercado-libre", "tiendanube"]
+}

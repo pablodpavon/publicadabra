@@ -1,0 +1,12 @@
+{
+  "name": "publicadabra",
+  "owner": {"name": "Publicadabra"},
+  "description": "Product listings for people who sell online in Latin America.",
+  "plugins": [
+    {
+      "name": "publicadabra",
+      "source": "./",
+      "description": "Puts together your product listings for each platform where you sell in Latin America."
+    }
+  ]
+}

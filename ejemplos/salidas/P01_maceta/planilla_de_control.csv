@@ -1,0 +1,8 @@
+producto,nombre,pagina,canal,pais,estado,faltantes,avisos,fecha_de_armado,fecha_de_carga,visitas_antes,visitas_despues
+P01,Maceta con plato,mercadolibre,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"ML-67, ML-63, ML-01, ML-13, ML-70, ML-45, ML-25, ML-47",24-dic-2026,,,
+P01,Maceta con plato,tiendanube,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"TN-47, TN-39, TN-42, TN-22, GG-36",24-dic-2026,,,
+P01,Maceta con plato,shopify,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"SH-21, SH-22, SH-55, GG-36, SH-31, SH-32",24-dic-2026,,,
+P01,Maceta con plato,woocommerce,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"WC-48, WC-76, WC-69, WC-52, GG-36",24-dic-2026,,,
+P01,Maceta con plato,google,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"GG-36, GG-53, GG-24, GG-78, GG-18, GG-114, GG-115",24-dic-2026,,,
+P01,Maceta con plato,meta_whatsapp,whatsapp_business,argentina,LISTA_PARA_PEGAR,nada,"MW-31, MW-16, MW-24",24-dic-2026,,,
+P01,Maceta con plato,facebook_marketplace,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"FM-46, FM-18",24-dic-2026,,,

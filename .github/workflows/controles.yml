@@ -1,0 +1,26 @@
+# En cada cambio: arma las descargas, corre las pruebas y el control de privacidad.
+# Solo lee el repositorio: no publica nada.
+name: controles
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  controles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Armar las descargas
+        run: bash tools/build.sh
+      - name: Pruebas
+        run: bash tools/probar.sh
+      - name: Control de privacidad
+        run: bash tools/check_public.sh
+      - name: Las descargas que se subieron son las de hoy
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git status --short
+            echo "Las descargas quedaron viejas. Corré: bash tools/build.sh, y subí también lo que cambie."
+            exit 1
+          fi

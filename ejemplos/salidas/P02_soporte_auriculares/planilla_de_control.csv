@@ -1,0 +1,8 @@
+producto,nombre,pagina,canal,pais,estado,faltantes,avisos,fecha_de_armado,fecha_de_carga,visitas_antes,visitas_despues
+P02,Soporte para auriculares,mercadolibre,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"LI-01, ML-47, ML-02, ML-67, ML-63, ML-70, ML-01, ML-13, ML-45, ML-25",24-dic-2026,,,
+P02,Soporte para auriculares,tiendanube,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"LI-01, TN-47, TN-42, GG-36",24-dic-2026,,,
+P02,Soporte para auriculares,shopify,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"LI-01, SH-43, SH-21, SH-22, SH-31, SH-32, GG-36",24-dic-2026,,,
+P02,Soporte para auriculares,woocommerce,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"LI-01, WC-48, WC-44, GG-36",24-dic-2026,,,
+P02,Soporte para auriculares,google,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"LI-01, GG-36, GG-53, GG-24, GG-78, GG-18, GG-114, GG-115",24-dic-2026,,,
+P02,Soporte para auriculares,meta_whatsapp,whatsapp_business,argentina,LISTA_PARA_PEGAR,nada,"LI-01, MW-16, MW-24",24-dic-2026,,,
+P02,Soporte para auriculares,facebook_marketplace,no_tiene,argentina,LISTA_PARA_PEGAR,nada,"LI-01, FM-46, FM-28, FM-18",24-dic-2026,,,

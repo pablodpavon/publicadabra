@@ -1,0 +1,9 @@
+producto,nombre,pagina,canal,pais,estado,faltantes,avisos,fecha_de_armado,fecha_de_carga,visitas_antes,visitas_despues
+P05,Botella térmica,mercadolibre,no_tiene,mexico,LISTA_PARA_PEGAR,nada,"ML-01, ML-13, ML-22, ML-63, ML-75, ML-25, ML-47",24-dic-2026,,,
+P05,Botella térmica,tiendanube,no_tiene,mexico,LISTA_PARA_PEGAR,nada,"TN-47, TN-42, TN-81",24-dic-2026,,,
+P05,Botella térmica,shopify,no_tiene,mexico,LISTA_PARA_PEGAR,nada,"SH-43, SH-67, SH-70, SH-66, SH-21, SH-22, SH-55",24-dic-2026,,,
+P05,Botella térmica,woocommerce,no_tiene,mexico,LISTA_PARA_PEGAR,nada,"WC-48, WC-49, WC-23, WC-28, WC-43, WC-45",24-dic-2026,,,
+P05,Botella térmica,google,no_tiene,mexico,LISTA_PARA_PEGAR,nada,"GG-24, GG-18, GG-27, GG-78, GG-115, GG-114",24-dic-2026,,,
+P05,Botella térmica,meta_whatsapp,whatsapp_business,mexico,LISTA_PARA_PEGAR,nada,"MW-16, MW-24",24-dic-2026,,,
+P05,Botella térmica,facebook_marketplace,no_tiene,mexico,LISTA_PARA_PEGAR,nada,"FM-46, FM-28, FM-18",24-dic-2026,,,
+P05,Botella térmica,amazon_mexico,no_tiene,mexico,FALTA_UN_DATO_TUYO,foto_1,"AM-65, AM-66, AM-52, AM-15, AM-58, AM-71, AM-83, AM-93",24-dic-2026,,,

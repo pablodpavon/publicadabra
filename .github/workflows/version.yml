@@ -1,0 +1,73 @@
+# Al subir una etiqueta de versión (por ejemplo v1.0.0): corre los tres controles, arma los paquetes
+# para instalar y publica la versión con todas las descargas. Si algo falla, no publica nada.
+# La etiqueta tiene que decir lo mismo que el archivo VERSION.
+#
+# Se suben siempre varios archivos sueltos a la vez, a propósito: si hubiera uno solo, Gemini CLI lo
+# tomaría como si fuera la extensión entera (https://geminicli.com/docs/extensions/releasing/).
+name: version
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: La etiqueta es la de VERSION
+        run: |
+          version=$(tr -d '[:space:]' < VERSION)
+          if [ "$GITHUB_REF_NAME" != "v$version" ]; then
+            echo "La etiqueta es $GITHUB_REF_NAME y VERSION dice $version. Tiene que ser v$version."
+            exit 1
+          fi
+      - name: Armar las descargas
+        run: bash tools/build.sh
+      - name: Pruebas
+        run: bash tools/probar.sh
+      - name: Control de privacidad
+        run: bash tools/check_public.sh
+      - name: Las descargas que se subieron son las de hoy
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git status --short
+            echo "Las descargas quedaron viejas. Corré: bash tools/build.sh, y subí también lo que cambie."
+            exit 1
+          fi
+      - name: Armar los paquetes para instalar
+        run: bash tools/paquetes.sh
+      - name: Escribir qué trae la versión
+        run: |
+          version=${GITHUB_REF_NAME#v}
+          # De CHANGELOG.md, lo de esta versión, con los links apuntando a esta etiqueta.
+          awk -v titulo="## $version " 'index($0, titulo) == 1 { va = 1; next } /^## / { va = 0 } va' CHANGELOG.md \
+            | sed -E "s#\]\(([^):#]+)\)#](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/\1)#g" > "$RUNNER_TEMP/cambios.md"
+          if ! grep -q '[^[:space:]]' "$RUNNER_TEMP/cambios.md"; then
+            echo "En CHANGELOG.md falta la parte de la versión $version."
+            exit 1
+          fi
+          {
+            echo "## What to download"
+            echo
+            echo "- **To attach in your AI's chat:** \`argentina.md\`, \`mexico.md\`, or \`completo.md\` (the other countries). If it doesn't fit, the one for a single selling platform, which starts with \`solo_\`. If that doesn't fit either, the one that starts with \`liviano_\`."
+            echo "- **The two \`.zip\` files** have the same instructions in the format of Claude's and Gemini's skills. We haven't tested them in those apps yet, so we don't give steps to install them."
+            echo
+            echo "How to choose a file and what to write to the AI is in the [README](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/README.md)."
+            echo
+            echo "## What changed"
+            cat "$RUNNER_TEMP/cambios.md"
+          } > "$RUNNER_TEMP/notas.md"
+      - name: Publicar la versión
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          version=${GITHUB_REF_NAME#v}
+          gh release create "$GITHUB_REF_NAME" --verify-tag \
+            --title "Publicadabra $version" --notes-file "$RUNNER_TEMP/notas.md" \
+            "dist/publicadabra-skill-claude_v$version.zip" \
+            "dist/publicadabra-skill-gemini_v$version.zip" \
+            para_tu_ia/*.md
